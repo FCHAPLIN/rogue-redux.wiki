@@ -1,5 +1,5 @@
 [Working on it...]
-** Character attributes **
+**Character attributes**
 
 -Strength
 -Intellect
@@ -10,20 +10,20 @@
 - Dodge
 - Initiative
 
-** Weapon attributes **
+**Weapon attributes**
 
 - Attack bonus, 
 - Parry bonus,
 - Agility malus
 
-** Armor attribute **
+**Armor attribute**
 
 - Protection bonus
 - Agility malus
 
-** Combat phase : ** 
+**Combat phase :** 
 
-*** 1 - Initiative ***
+***1 - Initiative***
 
 The best result attack first
 1D10 + initiative
