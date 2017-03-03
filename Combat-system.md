@@ -1,9 +1,9 @@
 [Working on it...]
 **Character attributes**
 
--Strength
--Intellect
--Agilility
+- Strength
+- Intellect
+- Agilility
 - Attack
 - Protection
 - Parry
