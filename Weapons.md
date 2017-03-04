@@ -18,10 +18,10 @@ Blunt : chance to inflict "Stun"
 
 | Name  | Initiative | Attack | Defense  | Type |
 |---|---|---|---|---|---|
-| Trident | +1  | +1  | -1  | Sharp |
-| Spear| +2  | 0  | -1  | Sharp |
-| Morningstar| +1  | +1  | +1  | Sharp |
-| Espadon | +1  | +2  | 0  | Sharp |
-| Baton | +2  | 0  | 0 | Blunt | 
-| War Axe  | -1  | +3  | +1  | Sharp |
-| War Hammer | 0  | +3  | 0 | Blunt |
+| Trident | +3  | +1  | +1  | Sharp |
+| Spear| +3  | +2  | 0  | Sharp |
+| Morningstar| +2  | +3  | 0  | Sharp |
+| Espadon | +2  | +2  | +1  | Sharp |
+| Baton | +4  | 0  | +1 | Blunt | 
+| War Axe  | +1  | +4  | +1  | Sharp |
+| War Hammer | +1  | +3  | +2 | Blunt |
