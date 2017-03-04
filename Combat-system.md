@@ -1,5 +1,3 @@
-#Combat System#
-
 [Working on it...]
 
 ##Character attributes##
@@ -43,6 +41,6 @@ vs
 
 Strength bonus + weapon damages - Armor protection 
 
-#Weapons#
+
 
 
