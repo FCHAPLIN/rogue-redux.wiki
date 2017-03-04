@@ -1,6 +1,8 @@
-*Combat System*
+#Combat System#
+
 [Working on it...]
-**Character attributes**
+
+##Character attributes##
 
 - Strength
 - Intellect
@@ -11,19 +13,19 @@
 - Dodge
 - Initiative
 
-**Weapon attributes**
+###Weapon attributes###
 
 - Attack bonus, 
 - Defense bonus,
 - Initiative bonus
 
-**Armor attribute**
+###Armor attribute###
 
 - Protection bonus
 - Initiative malus
 - Magic Malus
 
-**Combat phase :** 
+##Combat phase :## 
 
 ***1 - Initiative***
 
@@ -41,6 +43,6 @@ vs
 
 Strength bonus + weapon damages - Armor protection 
 
-*Weapons*
+#Weapons#
 
 
