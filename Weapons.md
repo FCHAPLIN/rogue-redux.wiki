@@ -1,5 +1,3 @@
-#Weapons#
-
 Sharp : chance to inflict "Bleeding"
 Blunt : chance to inflict "Stun" 
 
