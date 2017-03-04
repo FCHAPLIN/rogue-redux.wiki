@@ -6,13 +6,19 @@ Blunt : chance to inflict "Stun"
 ##One hand##
 
 | Name  | Initiative | Attack | Defense  | Type |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Dagger  | -2  | -1  | 0  | Sharp |
 | Short Sword  | -1  | 0  | 0  | Sharp |
 | Broadsword | 0  | 0  | 0  | Sharp |
 | Axe | 0  | +1  | 0  | Sharp |
 | Mace  | 0  | +1  | 0  | Blunt |
 | Flail | -1  | +2  | 0 | Blunt |
+
+| Name  | Initiative | Attack | Defense  | Type |
+|---|---|---|---|---
+| Buckler | -1  | 0  | +3  | Blunt|
+| Shield  | -2  | 0  | +4  | Blunt|
+| Targe | -4  | 0  | +6  | Blunt|
 
 ##Two hands##
 
